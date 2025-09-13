@@ -1,0 +1,111 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to top, skyblue);
+  overflow: hidden;
+  height: 100vh;
+}
+
+.scene {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+.sun {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: yellow;
+  animation: sunMove 10s infinite linear, sunColor 10s infinite linear;
+}
+
+@keyframes sunMove {
+  0%   { bottom: 0; }
+  50%  { bottom: 60%; }
+  100% { bottom: 0; }
+}
+
+@keyframes sunColor {
+  0%   { background: rgb(226, 165, 52); }
+  50%  { background: rgb(230, 230, 65); }
+  100% { background: rgb(250, 182, 98); }
+}
+
+.cloud {
+  position: absolute;
+  width: 120px;
+  height: 60px;
+  background: white;
+  border-radius: 60px;
+  opacity: 0.9;
+  box-shadow: 
+    40px 0px 0px rgb(155, 193, 228)e, 
+    80px 10px 0px rgb(155, 193, 228), 
+    20px 20px 0px rgb(155, 193, 228);
+
+}
+
+.cloud1 {
+  left: -200px;
+  top: 100px;
+  animation: cloudMove1 20s linear infinite;
+}
+
+.cloud2 {
+  right: -200px;
+  top: 180px;
+  animation: cloudMove2 25s linear infinite;
+}
+
+.cloud3 {
+  left: -200px;
+  top: 250px;
+  animation: cloudMove1 30s linear infinite;
+}
+
+.cloud4 {
+  left: -200px;
+  top: 250px;
+  animation: cloudMove1 35s linear infinite;
+}
+
+@keyframes cloudMove1 {
+  from { left: -200px; }
+  to { left: 100%; }
+}
+
+@keyframes cloudMove2 {
+  from { right: -200px; }
+  to { right: 100%; }
+}
+
+.mountain {
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 0;
+  height: 0;
+  border-left: 300px solid transparent;
+  border-right: 300px solid transparent;
+  border-bottom: 200px solid greenyellow;
+}
+
+#bottom {
+    margin-left: 190px;
+}
+
+#mountain-1{
+    margin-left: 530px;
+    position: absolute;
+    left: 30%;
+}
+#mountain-2{
+    margin-left: 370px;
+    position: absolute;
+    left: 10%
+}
